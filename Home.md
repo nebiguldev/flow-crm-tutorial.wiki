@@ -1,0 +1,2 @@
+analiz ok
+text it
