@@ -1,2 +1,0 @@
-analiz ok
-text it
